@@ -210,13 +210,21 @@ Available Balance: 1180.0
 
 On some Windows systems, use `py main.py` instead.
 
-## Contributors
+## Team Contributions
 
-| Name | Contribution |
-|---|---|
-| Supriyo Khan | Main Developer |
-| Suparna Paul | Testing and Documentation |
-| Sujata Saha | README Documentation and Project Information |
+This project was completed as a three-member team, with responsibilities divided across application development, test-case preparation, and project documentation. Contributions were integrated into the main repository through GitHub Pull Requests.
+
+| Team member | Contribution | GitHub evidence |
+|---|---|---|
+| **Supriyo Khan** | Main application development and project integration. | [Repository and source code](https://github.com/supriyokhan9-rgb/Personal-Expense-Calculator) |
+| **Suparna Paul** | Contributed the test-case screenshots and related testing material. | [Merged Pull Request #2](https://github.com/supriyokhan9-rgb/Personal-Expense-Calculator/pull/2) |
+| **Sujata Saha** | Contributed to the README, project explanation, and documentation. | [Merged Pull Request #1](https://github.com/supriyokhan9-rgb/Personal-Expense-Calculator/pull/1) |
+
+### Collaboration Workflow
+
+- The main application is maintained in the `main` branch.
+- Team contributions were submitted through separate working branches and integrated using Pull Requests.
+- Merged Pull Requests provide a record of the changes submitted by the respective contributors.
 
 ---
 
