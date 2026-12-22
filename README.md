@@ -29,8 +29,24 @@ The purpose of this project is to make basic personal expense tracking simple wh
 ```text
 Personal-Expense-Calculator/
 ├── main.py
+├── test_cases/
+│   ├── test1.png
+│   ├── test2.png
+│   ├── test3.png
+│   ├── test4.png
+│   └── test5.png
 └── README.md
 ```
+
+## Test Cases
+
+The `test_cases/` folder contains five screenshots of the program's test runs and sample outputs. These images provide visual evidence of the application's expense-entry and reporting behaviour.
+
+- [Test Case 1](test_cases/test1.png)
+- [Test Case 2](test_cases/test2.png)
+- [Test Case 3](test_cases/test3.png)
+- [Test Case 4](test_cases/test4.png)
+- [Test Case 5](test_cases/test5.png)
 
 ## Python Concepts Used
 
